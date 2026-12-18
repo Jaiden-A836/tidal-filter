@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Tidal Filter",
+    "slug": "tidal-filter",
+    "genre": "utility",
+    "seed": 379339548,
+    "os_target": "linux",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "dir_organizer",
+        "name": "Directory Organizer",
+        "desc": "Classify files by extension"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cobalt_ops",
+        "name": "Cobalt Ops",
+        "desc": "Blue on deep navy",
+        "extra": {
+          "accent": "#60A5FA",
+          "bg": "#0B1120",
+          "danger": "#FB923C",
+          "text": "#E0ECFF"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -20,
+      "name_max": 50,
+      "notes_limit": 18,
+      "poll_ticks": 2,
+      "tone_shift": -4
+    },
+    "description": "Tidal Filter is a small tool built in Rust for one job: Directory Organizer. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "db5ab9ca76741b6720059717a8b8bf1d51275aea0d6735fcba9e3bfc38e8d665",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
